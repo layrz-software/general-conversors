@@ -30,7 +30,7 @@ jobs:
           python3 -m build
         
       - name: Upload to Python Package Index
-        uses: pypa/gh-action-pypi-publish@v1.8.10
+        uses: pypa/gh-action-pypi-publish@v1.14.3
         with:
           user: ${{ secrets.GOLDENM_PYPI_USERNAME }}
           password: ${{ secrets.GOLDENM_PYPI_PASSWORD }}
